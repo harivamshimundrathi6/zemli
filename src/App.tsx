@@ -496,21 +496,14 @@ export function App() {
           </p>
         </motion.div>
 
-        <motion.div
-          variants={staggerContainer}
-          initial="initial"
-          whileInView="whileInView"
-          viewport={{ once: true, amount: 0.1 }}
-          className="relative mt-10 flex flex-col gap-6 md:pl-12"
-        >
+        <div className="relative mt-10 flex flex-col gap-6 md:pl-12">
           {/* Vertical Stack Connector Line */}
           <div className="pointer-events-none absolute bottom-10 left-4 top-10 hidden w-0.5 bg-gradient-to-b from-[#1B5E32] via-[#1B5E32]/40 to-[#D97706] md:block" />
 
           {/* Layer 1 */}
           <motion.div
-            variants={staggerItem}
+            {...fadeUp}
             whileHover={{ y: -4 }}
-            transition={{ duration: 0.25 }}
             className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row"
           >
             <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#1B5E32] bg-white text-xs font-extrabold text-[#1B5E32] shadow-xs md:flex">
@@ -557,9 +550,8 @@ export function App() {
 
           {/* Layer 2 */}
           <motion.div
-            variants={staggerItem}
+            {...fadeUp}
             whileHover={{ y: -4 }}
-            transition={{ duration: 0.25 }}
             className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row-reverse"
           >
             <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#1B5E32] bg-white text-xs font-extrabold text-[#1B5E32] shadow-xs md:flex">
@@ -606,9 +598,8 @@ export function App() {
 
           {/* Layer 3 */}
           <motion.div
-            variants={staggerItem}
+            {...fadeUp}
             whileHover={{ y: -4 }}
-            transition={{ duration: 0.25 }}
             className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row"
           >
             <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#D97706] bg-white text-xs font-extrabold text-[#D97706] shadow-xs md:flex">
@@ -652,7 +643,7 @@ export function App() {
               </ul>
             </div>
           </motion.div>
-        </motion.div>
+        </div>
       </section>
 
       {/* Three Farmer Business Models */}
