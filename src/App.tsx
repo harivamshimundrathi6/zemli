@@ -97,7 +97,12 @@ export function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-    <div className="min-h-screen bg-[#F9FBF8] text-[#111E24]">
+    <div className="relative min-h-screen bg-[#F5F9F3] bg-[radial-gradient(#dce8dc_1px,transparent_1px)] [background-size:24px_24px] text-[#111E24]">
+      {/* Subtle organic ambient glows */}
+      <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+        <div className="absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full bg-[#1B5E32]/[0.06] blur-3xl" />
+        <div className="absolute top-[40%] -left-40 h-[440px] w-[440px] rounded-full bg-[#D97706]/[0.05] blur-3xl" />
+      </div>
       {/* Top Navbar */}
       <motion.header
         initial={{ y: -16, opacity: 0 }}
