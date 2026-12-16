@@ -500,24 +500,24 @@ export function App() {
           variants={staggerContainer}
           initial="initial"
           whileInView="whileInView"
-          viewport={{ once: true, amount: 0.15 }}
-          className="mt-10 grid gap-6 md:grid-cols-3"
+          viewport={{ once: true, amount: 0.1 }}
+          className="mt-10 flex flex-col gap-6"
         >
           {/* Layer 1 */}
           <motion.div
             variants={staggerItem}
-            whileHover={{ y: -5 }}
+            whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md"
+            className="group flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md md:flex-row"
           >
-            <div className="h-44 w-full overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9]">
+            <div className="h-52 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-80 md:border-b-0 md:border-r">
               <img
                 src="/images/layer-infrastructure.jpg"
                 alt="Modular shade-net greenhouse with drip irrigation"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>
-            <div className="p-6">
+            <div className="flex-1 p-6 sm:p-7">
               <div className="flex items-center justify-between">
                 <span className="rounded-full bg-[#EAF4EC] px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
                   {t.threeLayer.layers[0].tag}
@@ -541,18 +541,18 @@ export function App() {
           {/* Layer 2 */}
           <motion.div
             variants={staggerItem}
-            whileHover={{ y: -5 }}
+            whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md"
+            className="group flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md md:flex-row"
           >
-            <div className="h-44 w-full overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9]">
+            <div className="h-52 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-80 md:border-b-0 md:border-r">
               <img
                 src="/images/layer-smart-tech.jpg"
                 alt="IoT soil moisture sensor and digital crop monitoring"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>
-            <div className="p-6">
+            <div className="flex-1 p-6 sm:p-7">
               <div className="flex items-center justify-between">
                 <span className="rounded-full bg-[#EAF4EC] px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
                   {t.threeLayer.layers[1].tag}
@@ -576,18 +576,18 @@ export function App() {
           {/* Layer 3 */}
           <motion.div
             variants={staggerItem}
-            whileHover={{ y: -5 }}
+            whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md"
+            className="group flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md md:flex-row"
           >
-            <div className="h-44 w-full overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9]">
+            <div className="h-52 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-80 md:border-b-0 md:border-r">
               <img
                 src="/images/layer-inputs.jpg"
                 alt="Quality nursery saplings, seedlings, and bio-inputs"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>
-            <div className="p-6">
+            <div className="flex-1 p-6 sm:p-7">
               <div className="flex items-center justify-between">
                 <span className="rounded-full bg-[#EAF4EC] px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
                   {t.threeLayer.layers[2].tag}
