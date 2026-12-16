@@ -1113,8 +1113,7 @@ export function App() {
             </div>
           </div>
 
-          <div className="mt-6 flex flex-col justify-between gap-3 text-[11px] text-white/75 sm:flex-row sm:items-center">
-            <span className="font-mono">CIN: U01619AP2026PTC129288</span>
+          <div className="mt-6 flex flex-col justify-end gap-3 text-[11px] text-white/75 sm:flex-row sm:items-center">
             <span>
               © 2026 Zemli Agri Tech Private Limited. Seed-to-Market End-to-End
               Partner for Smallholder Farmers.
