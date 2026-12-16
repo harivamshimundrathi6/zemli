@@ -501,37 +501,54 @@ export function App() {
           initial="initial"
           whileInView="whileInView"
           viewport={{ once: true, amount: 0.1 }}
-          className="mt-10 flex flex-col gap-6"
+          className="relative mt-10 flex flex-col gap-6 md:pl-12"
         >
+          {/* Vertical Stack Connector Line */}
+          <div className="pointer-events-none absolute bottom-10 left-4 top-10 hidden w-0.5 bg-gradient-to-b from-[#1B5E32] via-[#1B5E32]/40 to-[#D97706] md:block" />
+
           {/* Layer 1 */}
           <motion.div
             variants={staggerItem}
             whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md md:flex-row"
+            className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row"
           >
-            <div className="h-52 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-80 md:border-b-0 md:border-r">
+            <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#1B5E32] bg-white text-xs font-extrabold text-[#1B5E32] shadow-xs md:flex">
+              01
+            </div>
+            <div className="relative h-56 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-[340px] md:border-b-0 md:border-r">
               <img
                 src="/images/layer-infrastructure.jpg"
                 alt="Modular shade-net greenhouse with drip irrigation"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+              <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] backdrop-blur-xs">
+                01 / 03
+              </span>
             </div>
-            <div className="flex-1 p-6 sm:p-7">
+            <div className="flex flex-1 flex-col justify-center p-6 sm:p-8">
               <div className="flex items-center justify-between">
-                <span className="rounded-full bg-[#EAF4EC] px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
+                <span className="rounded-full bg-[#EAF4EC] px-3 py-1 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
                   {t.threeLayer.layers[0].tag}
                 </span>
-                <Tractor className="h-4 w-4 text-[#1B5E32]" />
+                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#EAF4EC] text-[#1B5E32]">
+                  <Tractor className="h-4 w-4" />
+                </div>
               </div>
-              <h3 className="mt-3 text-lg font-bold text-[#111E24]">
+              <h3 className="mt-3 text-xl font-extrabold text-[#111E24]">
                 {t.threeLayer.layers[0].title}
               </h3>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#4B5E68]">
+              <ul className="mt-5 grid gap-3 text-sm text-[#4B5E68] sm:grid-cols-2">
                 {t.threeLayer.layers[0].bullets.map((b) => (
-                  <li key={b} className="flex items-start gap-2">
+                  <li
+                    key={b}
+                    className="flex items-start gap-2.5 rounded-xl border border-[#EDF2EC] bg-[#F7FAF5] p-3"
+                  >
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B5E32]" />
-                    <span>{b}</span>
+                    <span className="text-xs leading-relaxed font-medium text-[#2A3B44]">
+                      {b}
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -543,30 +560,44 @@ export function App() {
             variants={staggerItem}
             whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md md:flex-row"
+            className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row"
           >
-            <div className="h-52 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-80 md:border-b-0 md:border-r">
+            <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#1B5E32] bg-white text-xs font-extrabold text-[#1B5E32] shadow-xs md:flex">
+              02
+            </div>
+            <div className="relative h-56 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-[340px] md:border-b-0 md:border-r">
               <img
                 src="/images/layer-smart-tech.jpg"
                 alt="IoT soil moisture sensor and digital crop monitoring"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+              <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] backdrop-blur-xs">
+                02 / 03
+              </span>
             </div>
-            <div className="flex-1 p-6 sm:p-7">
+            <div className="flex flex-1 flex-col justify-center p-6 sm:p-8">
               <div className="flex items-center justify-between">
-                <span className="rounded-full bg-[#EAF4EC] px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
+                <span className="rounded-full bg-[#EAF4EC] px-3 py-1 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
                   {t.threeLayer.layers[1].tag}
                 </span>
-                <Cpu className="h-4 w-4 text-[#1B5E32]" />
+                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#EAF4EC] text-[#1B5E32]">
+                  <Cpu className="h-4 w-4" />
+                </div>
               </div>
-              <h3 className="mt-3 text-lg font-bold text-[#111E24]">
+              <h3 className="mt-3 text-xl font-extrabold text-[#111E24]">
                 {t.threeLayer.layers[1].title}
               </h3>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#4B5E68]">
+              <ul className="mt-5 grid gap-3 text-sm text-[#4B5E68] sm:grid-cols-2">
                 {t.threeLayer.layers[1].bullets.map((b) => (
-                  <li key={b} className="flex items-start gap-2">
+                  <li
+                    key={b}
+                    className="flex items-start gap-2.5 rounded-xl border border-[#EDF2EC] bg-[#F7FAF5] p-3"
+                  >
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B5E32]" />
-                    <span>{b}</span>
+                    <span className="text-xs leading-relaxed font-medium text-[#2A3B44]">
+                      {b}
+                    </span>
                   </li>
                 ))}
               </ul>
@@ -578,30 +609,44 @@ export function App() {
             variants={staggerItem}
             whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-xs transition-shadow hover:shadow-md md:flex-row"
+            className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row"
           >
-            <div className="h-52 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-80 md:border-b-0 md:border-r">
+            <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#D97706] bg-white text-xs font-extrabold text-[#D97706] shadow-xs md:flex">
+              03
+            </div>
+            <div className="relative h-56 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-[340px] md:border-b-0 md:border-r">
               <img
                 src="/images/layer-inputs.jpg"
                 alt="Quality nursery saplings, seedlings, and bio-inputs"
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+              <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] backdrop-blur-xs">
+                03 / 03
+              </span>
             </div>
-            <div className="flex-1 p-6 sm:p-7">
+            <div className="flex flex-1 flex-col justify-center p-6 sm:p-8">
               <div className="flex items-center justify-between">
-                <span className="rounded-full bg-[#EAF4EC] px-2.5 py-0.5 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
+                <span className="rounded-full bg-[#EAF4EC] px-3 py-1 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
                   {t.threeLayer.layers[2].tag}
                 </span>
-                <Sprout className="h-4 w-4 text-[#1B5E32]" />
+                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#EAF4EC] text-[#1B5E32]">
+                  <Sprout className="h-4 w-4" />
+                </div>
               </div>
-              <h3 className="mt-3 text-lg font-bold text-[#111E24]">
+              <h3 className="mt-3 text-xl font-extrabold text-[#111E24]">
                 {t.threeLayer.layers[2].title}
               </h3>
-              <ul className="mt-4 space-y-2.5 text-sm text-[#4B5E68]">
+              <ul className="mt-5 grid gap-3 text-sm text-[#4B5E68] sm:grid-cols-2">
                 {t.threeLayer.layers[2].bullets.map((b) => (
-                  <li key={b} className="flex items-start gap-2">
+                  <li
+                    key={b}
+                    className="flex items-start gap-2.5 rounded-xl border border-[#EDF2EC] bg-[#F7FAF5] p-3"
+                  >
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B5E32]" />
-                    <span>{b}</span>
+                    <span className="text-xs leading-relaxed font-medium text-[#2A3B44]">
+                      {b}
+                    </span>
                   </li>
                 ))}
               </ul>
