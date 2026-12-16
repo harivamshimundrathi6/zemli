@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, MotionConfig, AnimatePresence } from 'motion/react';
+import { motion, MotionConfig, AnimatePresence, useScroll, useSpring } from 'motion/react';
 import { translations, type Lang } from './translations';
 import {
   ArrowRight,
@@ -62,6 +62,12 @@ export function App() {
   const t = translations[lang];
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [showTopBtn, setShowTopBtn] = useState(false);
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, {
+    stiffness: 120,
+    damping: 24,
+    restDelta: 0.001,
+  });
   const [formData, setFormData] = useState({
     name: '',
     category: 'Institutional / NBFC / Buyer Partner',
@@ -98,6 +104,11 @@ export function App() {
   return (
     <MotionConfig reducedMotion="user">
     <div className="relative min-h-screen bg-[#F5F9F3] bg-[radial-gradient(#dce8dc_1px,transparent_1px)] [background-size:24px_24px] text-[#111E24]">
+      {/* Scroll Progress Bar */}
+      <motion.div
+        style={{ scaleX }}
+        className="fixed left-0 right-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-[#1B5E32] via-[#2E7D32] to-[#D97706]"
+      />
       {/* Subtle organic ambient glows */}
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
         <div className="absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full bg-[#1B5E32]/[0.06] blur-3xl" />
@@ -270,13 +281,18 @@ export function App() {
             transition={{ duration: 0.55, delay: 0.1 }}
             className="relative lg:col-span-6"
           >
-            <div className="h-[390px] w-full overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+              className="h-[390px] w-full overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm"
+            >
               <img
                 src="/images/hero-farmers.jpg"
                 alt="Women smallholder farmers tending green crops with drip irrigation in Andhra Pradesh"
                 className="h-full w-full object-cover"
               />
-            </div>
+            </motion.div>
 
             {/* Overlapping Connected Seed-to-Market Workflow Card */}
             <motion.div
