@@ -20,7 +20,6 @@ import {
   Microscope,
   Store,
   IdCard,
-  Info,
   Radio,
   Brain,
   FlaskConical,
@@ -1029,40 +1028,6 @@ export function App() {
               timely farmer settlement.
             </p>
           </motion.div>
-        </motion.div>
-
-        {/* Market & Buyer Channels Banner */}
-        <motion.div
-          {...fadeUp}
-          className="mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#E5EAE3] bg-white p-6 md:flex-row md:items-center"
-        >
-          <div className="flex items-start gap-4">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FDF1E8] text-[#9A5B13]">
-              <Info className="h-5 w-5" />
-            </div>
-            <div>
-              <h4 className="text-sm font-bold text-[#111E24]">
-                Market &amp; Buyer Channels
-              </h4>
-              <p className="mt-1 max-w-3xl text-xs leading-relaxed text-[#52646E]">
-                <strong className="font-semibold text-[#111E24]">
-                  Prospective / Target Buyer Channels:
-                </strong>{' '}
-                Zemli Agri Tech is structuring produce aggregation and grading
-                standards to supply institutional and B2B buyers such as{' '}
-                <strong className="font-semibold text-[#111E24]">
-                  NinjaCart, BigBasket, Reliance, World Mart, and regional local
-                  markets.
-                </strong>{' '}
-                These represent target market channels and are distinct from
-                confirmed commercial partnerships.
-              </p>
-            </div>
-          </div>
-
-          <span className="shrink-0 rounded-full bg-[#F1F5F2] px-3.5 py-1.5 text-[11px] font-semibold text-[#475569]">
-            Target Channels (Not Confirmed Partnerships)
-          </span>
         </motion.div>
       </section>
 
