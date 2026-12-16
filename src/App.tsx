@@ -338,6 +338,56 @@ export function App() {
         </div>
       </section>
 
+      {/* Impact & Metrics Bar (Kheyti-inspired) */}
+      <section className="bg-[#1B5E32] py-10 text-white">
+        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 md:grid-cols-4">
+          <motion.div
+            {...fadeUp}
+            className="border-l-2 border-[#D97706] pl-4"
+          >
+            <div className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+              50+
+            </div>
+            <div className="mt-1 text-xs font-medium text-white/80">
+              Women Farmers (Launch Cohort)
+            </div>
+          </motion.div>
+          <motion.div
+            {...fadeUp}
+            className="border-l-2 border-[#D97706] pl-4"
+          >
+            <div className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+              100+
+            </div>
+            <div className="mt-1 text-xs font-medium text-white/80">
+              Scale Target Across Mandals
+            </div>
+          </motion.div>
+          <motion.div
+            {...fadeUp}
+            className="border-l-2 border-[#D97706] pl-4"
+          >
+            <div className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+              3-Layer
+            </div>
+            <div className="mt-1 text-xs font-medium text-white/80">
+              Integrated Operating Stack
+            </div>
+          </motion.div>
+          <motion.div
+            {...fadeUp}
+            className="border-l-2 border-[#D97706] pl-4"
+          >
+            <div className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+              TE / EN
+            </div>
+            <div className="mt-1 text-xs font-medium text-white/80">
+              Bilingual Field Support
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Project Dharitri Section */}
       <section id="project-dharitri" className="mx-auto max-w-6xl px-6 py-12">
         <motion.div
@@ -979,6 +1029,99 @@ export function App() {
           <span className="shrink-0 rounded-full bg-[#F1F5F2] px-3.5 py-1.5 text-[11px] font-semibold text-[#475569]">
             Target Channels (Not Confirmed Partnerships)
           </span>
+        </motion.div>
+      </section>
+
+      {/* Farmer Stories / Voices from the Field */}
+      <section className="mx-auto max-w-6xl px-6 py-16">
+        <motion.div {...fadeUp} className="max-w-2xl">
+          <div className="text-[11px] font-bold tracking-wider text-[#1B5E32] uppercase">
+            VOICES FROM THE FIELD
+          </div>
+          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#111E24]">
+            Empowering Women Smallholder Farmers
+          </h2>
+          <p className="mt-3 text-sm leading-relaxed text-[#4B5E68]">
+            Designed with SHG and smallholder farmers in Andhra Pradesh to
+            reduce climate risk, improve crop quality, and ensure reliable
+            market access.
+          </p>
+        </motion.div>
+
+        <div className="mt-10 grid gap-6 md:grid-cols-2">
+          <motion.div
+            {...fadeUp}
+            whileHover={{ y: -4 }}
+            className="rounded-2xl border border-[#E5EAE3] bg-white p-7 shadow-xs transition-shadow hover:shadow-md"
+          >
+            <p className="text-sm leading-relaxed text-[#2A3B44]">
+              &ldquo;With shade-net protection, drip irrigation, and timely
+              agronomist advice in Telugu, we can plan our vegetable cycles with
+              confidence instead of worrying about unpredictable weather.&rdquo;
+            </p>
+            <div className="mt-6 flex items-center justify-between border-t border-[#F0F4EF] pt-4">
+              <div>
+                <div className="text-sm font-bold text-[#111E24]">
+                  Padma Kumari
+                </div>
+                <div className="text-xs text-[#52646E]">
+                  Women SHG Member • Eluru District, AP
+                </div>
+              </div>
+              <span className="rounded-full bg-[#EAF4EC] px-3 py-1 text-[11px] font-semibold text-[#1B5E32]">
+                Project Dharitri
+              </span>
+            </div>
+          </motion.div>
+
+          <motion.div
+            {...fadeUp}
+            whileHover={{ y: -4 }}
+            className="rounded-2xl border border-[#E5EAE3] bg-white p-7 shadow-xs transition-shadow hover:shadow-md"
+          >
+            <p className="text-sm leading-relaxed text-[#2A3B44]">
+              &ldquo;Having quality seeds, bio-inputs, and a clear buyback
+              pathway in one place saves us from middlemen and helps our entire
+              group earn fairer returns.&rdquo;
+            </p>
+            <div className="mt-6 flex items-center justify-between border-t border-[#F0F4EF] pt-4">
+              <div>
+                <div className="text-sm font-bold text-[#111E24]">
+                  Lakshmi Devi
+                </div>
+                <div className="text-xs text-[#52646E]">
+                  Smallholder Farmer • Agiripalli Mandal, AP
+                </div>
+              </div>
+              <span className="rounded-full bg-[#FDF1E8] px-3 py-1 text-[11px] font-semibold text-[#9A5B13]">
+                SHG / SERP Focus
+              </span>
+            </div>
+          </motion.div>
+        </div>
+
+        {/* Ecosystem & Partner Alignment Strip */}
+        <motion.div
+          {...fadeUp}
+          className="mt-10 rounded-2xl border border-[#E5EAE3] bg-[#F7FAF5] p-6 text-center"
+        >
+          <div className="text-[11px] font-bold tracking-wider text-[#64748B] uppercase">
+            ECOSYSTEM ALIGNMENT &amp; STAKEHOLDER NETWORK
+          </div>
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-4 sm:gap-8">
+            <span className="rounded-lg border border-[#E5EAE3] bg-white px-4 py-2 text-xs font-bold text-[#1B5E32]">
+              SERP / Women SHGs
+            </span>
+            <span className="rounded-lg border border-[#E5EAE3] bg-white px-4 py-2 text-xs font-bold text-[#1B5E32]">
+              FPO Collectives
+            </span>
+            <span className="rounded-lg border border-[#E5EAE3] bg-white px-4 py-2 text-xs font-bold text-[#1B5E32]">
+              NBFC &amp; Agri-Finance
+            </span>
+            <span className="rounded-lg border border-[#E5EAE3] bg-white px-4 py-2 text-xs font-bold text-[#1B5E32]">
+              Institutional B2B Buyers
+            </span>
+          </div>
         </motion.div>
       </section>
 
