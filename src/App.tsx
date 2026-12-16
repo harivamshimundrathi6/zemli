@@ -560,12 +560,12 @@ export function App() {
             variants={staggerItem}
             whileHover={{ y: -4 }}
             transition={{ duration: 0.25 }}
-            className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row"
+            className="group relative flex flex-col overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm transition-all hover:border-[#1B5E32]/40 hover:shadow-lg md:flex-row-reverse"
           >
             <div className="absolute -left-12 top-1/2 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#1B5E32] bg-white text-xs font-extrabold text-[#1B5E32] shadow-xs md:flex">
               02
             </div>
-            <div className="relative h-56 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-[340px] md:border-b-0 md:border-r">
+            <div className="relative h-56 w-full shrink-0 overflow-hidden border-b border-[#F0F4EF] bg-[#FAFBF9] md:h-auto md:w-[340px] md:border-b-0 md:border-l">
               <img
                 src="/images/layer-smart-tech.jpg"
                 alt="IoT soil moisture sensor and digital crop monitoring"
