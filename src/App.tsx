@@ -57,6 +57,40 @@ const staggerItem = {
   },
 };
 
+function CountUp({ to, suffix = '' }: { to: number; suffix?: string }) {
+  const [val, setVal] = useState(0);
+  const [started, setStarted] = useState(false);
+
+  useEffect(() => {
+    if (!started) return;
+    let start = 0;
+    const duration = 1100;
+    const stepTime = 20;
+    const steps = duration / stepTime;
+    const inc = to / steps;
+    const timer = setInterval(() => {
+      start += inc;
+      if (start >= to) {
+        setVal(to);
+        clearInterval(timer);
+      } else {
+        setVal(Math.floor(start));
+      }
+    }, stepTime);
+    return () => clearInterval(timer);
+  }, [started, to]);
+
+  return (
+    <motion.span
+      onViewportEnter={() => setStarted(true)}
+      viewport={{ once: true }}
+    >
+      {val}
+      {suffix}
+    </motion.span>
+  );
+}
+
 export function App() {
   const [lang, setLang] = useState<Lang>('en');
   const t = translations[lang];
@@ -346,7 +380,7 @@ export function App() {
             className="border-l-2 border-[#D97706] pl-4"
           >
             <div className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-              50+
+              <CountUp to={50} suffix="+" />
             </div>
             <div className="mt-1 text-xs font-medium text-white/80">
               Women Farmers (Launch Cohort)
@@ -357,7 +391,7 @@ export function App() {
             className="border-l-2 border-[#D97706] pl-4"
           >
             <div className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-              100+
+              <CountUp to={100} suffix="+" />
             </div>
             <div className="mt-1 text-xs font-medium text-white/80">
               Scale Target Across Mandals
@@ -1050,7 +1084,10 @@ export function App() {
 
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <motion.div
-            {...fadeUp}
+            initial={{ opacity: 0, x: -24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             whileHover={{ y: -4 }}
             className="rounded-2xl border border-[#E5EAE3] bg-white p-7 shadow-xs transition-shadow hover:shadow-md"
           >
