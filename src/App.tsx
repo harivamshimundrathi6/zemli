@@ -204,7 +204,7 @@ export function App() {
             className="lg:col-span-6"
           >
             <div className="inline-flex items-center gap-2 rounded-full bg-[#EAF4EC] px-3.5 py-1.5 text-[11px] font-bold tracking-wider text-[#1B5E32] uppercase">
-              <span className="h-2 w-2 rounded-full bg-[#1B5E32]" />
+              <span className="h-2 w-2 animate-pulse rounded-full bg-[#1B5E32]" />
               {t.hero.badge}
             </div>
 
@@ -274,7 +274,11 @@ export function App() {
             </div>
 
             {/* Overlapping Connected Seed-to-Market Workflow Card */}
-            <div className="relative z-10 mx-4 -mt-32 rounded-2xl border border-[#E5EAE3] bg-white p-5 shadow-lg sm:mx-5">
+            <motion.div
+              animate={{ y: [0, -6, 0] }}
+              transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+              className="relative z-10 mx-4 -mt-32 rounded-2xl border border-[#E5EAE3] bg-white p-5 shadow-lg sm:mx-5"
+            >
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2 text-sm font-bold text-[#111E24]">
                   <Network className="h-4 w-4 text-[#1B5E32]" />
@@ -308,7 +312,7 @@ export function App() {
                   </div>
                 ))}
               </div>
-            </div>
+            </motion.div>
           </motion.div>
         </div>
       </section>
