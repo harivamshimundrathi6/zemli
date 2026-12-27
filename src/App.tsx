@@ -1105,25 +1105,33 @@ export function App() {
         {/* Field Video Showcase */}
         <motion.div
           {...fadeUp}
-          className="mt-10 overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white p-4 shadow-xs sm:p-6"
+          className="mt-10 overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white shadow-sm"
         >
-          <div className="mb-4 flex items-center justify-between">
-            <div>
-              <div className="text-[11px] font-bold tracking-wider text-[#1B5E32] uppercase">
+          <div className="grid items-center md:grid-cols-12">
+            <div className="p-6 sm:p-8 md:col-span-5">
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#EAF4EC] px-3 py-1 text-[10px] font-bold tracking-wider text-[#1B5E32] uppercase">
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#1B5E32]" />
                 FIELD IN ACTION
               </div>
-              <h3 className="mt-1 text-lg font-bold text-[#111E24]">
-                Zemli Agri Tech — On-Ground Highlights
+              <h3 className="mt-4 text-2xl font-extrabold tracking-tight text-[#111E24]">
+                Climate-Resilient Protected Cultivation
               </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#4B5E68]">
+                Modular shade-net structures designed to protect high-value
+                crops from extreme weather while improving yield consistency.
+              </p>
+            </div>
+            <div className="relative h-64 w-full overflow-hidden md:col-span-7 md:h-80">
+              <video
+                src="/videos/zemli-field.mp4"
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="h-full w-full object-cover"
+              />
             </div>
           </div>
-          <video
-            src="/videos/zemli-field.mp4"
-            controls
-            playsInline
-            preload="metadata"
-            className="max-h-[460px] w-full rounded-xl bg-black object-cover"
-          />
         </motion.div>
 
         {/* Ecosystem & Partner Alignment Strip */}
