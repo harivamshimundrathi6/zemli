@@ -15,7 +15,7 @@ export const translations = {
       badge: 'PROJECT DHARITRI • SEED-TO-MARKET OPERATING PLATFORM',
       title: 'End-to-End Agritech & Market Linkage for Smallholder Farmers.',
       subtitle:
-        'Connecting farm infrastructure, smart soil & crop intelligence, quality seeds and bio inputs, and transparent buyback—starting with 50 women farmers in Andhra Pradesh.',
+        'Connecting farm infrastructure, smart field intelligence, quality inputs, and market linkage for smallholder farmers.',
       exploreBtn: 'Explore the Platform',
       dharitriBtn: 'View Project Dharitri',
       stat1Label: 'Women Farmers (Launch)',
@@ -40,7 +40,7 @@ export const translations = {
       descMid: ', Project Dharitri launches with',
       descMid2: 'women farmers and is architected to scale to',
       descAfter:
-        'farmers across multiple mandals and districts with full Telugu & English bilingual workflows.',
+        'farmers across Andhra Pradesh with Telugu & English support.',
       locLabel: 'LOCATION',
       locVal: 'Agiripalli Mandal, Eluru',
       cohortLabel: 'LAUNCH COHORT',
@@ -50,19 +50,19 @@ export const translations = {
       cards: [
         {
           title: 'Geo-Tagged Farm Profiles',
-          desc: 'Digital farm profiles that help connect smallholder plots with tailored agronomy and market opportunities.',
+          desc: 'Digital farm profiles connecting smallholder plots with tailored agronomy.',
           footerLeft: 'Field Mapping',
           footerRight: 'Active',
         },
         {
           title: 'Smart Crop Advisory',
-          desc: 'Early crop stress and disease insights paired with expert agronomist guidance to protect yields.',
-          badge: 'Agronomist-Backed Insights',
+          desc: 'Early crop insights paired with expert agronomist guidance.',
+          badge: 'Agronomist-Backed',
         },
         {
           title: 'Soil & Field Intelligence',
-          desc: 'Modern soil and moisture monitoring designed to support data-driven irrigation and nutrition decisions.',
-          badge: 'Pilot-Ready Architecture',
+          desc: 'Modern soil and moisture monitoring for smarter crop decisions.',
+          badge: 'Pilot-Ready',
         },
       ],
     },
@@ -70,7 +70,7 @@ export const translations = {
       eyebrow: 'INTEGRATED OPERATING STACK',
       title: 'The Three-Layer Zemli Model',
       subtitle:
-        'A unified farm-level operating architecture combining physical climate-resilient infrastructure, connected field intelligence, and verified agricultural inputs.',
+        'Combining climate-resilient infrastructure, connected field intelligence, and quality inputs.',
       layers: [
         {
           tag: 'LAYER 1',
@@ -78,8 +78,6 @@ export const translations = {
           bullets: [
             'Climate-resilient protected cultivation',
             'Efficient water & irrigation support',
-            'Sustainable farm-level energy solutions',
-            'End-to-end setup & upkeep support',
           ],
         },
         {
@@ -87,9 +85,7 @@ export const translations = {
           title: 'Smart Agriculture Technology',
           bullets: [
             'Connected soil & field intelligence',
-            'Early crop health & stress insights',
-            'Digital crop monitoring & guidance',
-            'Dedicated field support & advisory',
+            'Digital crop monitoring & advisory',
           ],
         },
         {
@@ -98,8 +94,6 @@ export const translations = {
           bullets: [
             'Quality seeds & verified saplings',
             'Eco-friendly bio-inputs & nutrition',
-            'Balanced crop care solutions',
-            'Reliable seasonal input access',
           ],
         },
       ],
