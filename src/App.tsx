@@ -1102,6 +1102,30 @@ export function App() {
           </motion.div>
         </div>
 
+        {/* Field Video Showcase */}
+        <motion.div
+          {...fadeUp}
+          className="mt-10 overflow-hidden rounded-2xl border border-[#E5EAE3] bg-white p-4 shadow-xs sm:p-6"
+        >
+          <div className="mb-4 flex items-center justify-between">
+            <div>
+              <div className="text-[11px] font-bold tracking-wider text-[#1B5E32] uppercase">
+                FIELD IN ACTION
+              </div>
+              <h3 className="mt-1 text-lg font-bold text-[#111E24]">
+                Zemli Agri Tech — On-Ground Highlights
+              </h3>
+            </div>
+          </div>
+          <video
+            src="/videos/zemli-field.mp4"
+            controls
+            playsInline
+            preload="metadata"
+            className="max-h-[460px] w-full rounded-xl bg-black object-cover"
+          />
+        </motion.div>
+
         {/* Ecosystem & Partner Alignment Strip */}
         <motion.div
           {...fadeUp}
